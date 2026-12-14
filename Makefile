@@ -65,3 +65,7 @@ uninstall:
 clean:
 	@rm -f -- $(PDFS) rome-*/master.pdf rome-*/cover.pdf rome-*/pdf/*-volume-*.pdf
 	@$(PYTHON) -B bin/logos.py clean all
+
+
+.PHONY: db
+db: ; @cat -- README.md
